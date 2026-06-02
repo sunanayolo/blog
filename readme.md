@@ -70,7 +70,7 @@ export default {
 ```bash
 npm run docs:dev
 ```
-访问：http://localhost:5173
+
 
 ## 三、打包博客（生成网页文件，用于部署）
 ```bash
